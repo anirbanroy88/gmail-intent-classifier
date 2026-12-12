@@ -1,0 +1,7 @@
+/target/
+/.gradle/
+/build/
+/.credentials/
+/client_secret.json
+/.env
+*.log
